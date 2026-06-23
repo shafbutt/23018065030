@@ -1,0 +1,335 @@
+/* =============================================
+   SHAF RIZWAN – CV STYLESHEET
+   Two-column layout: dark blue sidebar + white main
+   ============================================= */
+
+/* ---------- RESET & BASE ---------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #e8e8e8;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 30px 0;
+  color: #1a1a1a;
+}
+
+/* ---------- CV WRAPPER ---------- */
+.cv-wrapper {
+  display: flex;
+  width: 794px;           /* A4 width at 96dpi */
+  min-height: 1123px;     /* A4 height at 96dpi */
+  background: #ffffff;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.18);
+}
+
+/* =============================================
+   SIDEBAR
+   ============================================= */
+.sidebar {
+  width: 220px;
+  min-height: 100%;
+  background-color: #1B3A6B;
+  padding: 28px 18px 30px 18px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Initials Box */
+.initials-box {
+  width: 72px;
+  height: 72px;
+  background: #ffffff;
+  color: #1B3A6B;
+  font-size: 24px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: 1px;
+  border-radius: 2px;
+  margin-bottom: 4px;
+}
+
+/* Sidebar Section */
+.sb-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sb-heading {
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(255,255,255,0.5);
+}
+
+/* Sidebar Lists */
+.sb-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sb-list li {
+  color: #d8e4f5;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+/* Plain list (contact) */
+.sb-list.plain li {
+  padding-left: 0;
+}
+
+/* Bullet list (skills) */
+.sb-list.bullets li {
+  padding-left: 12px;
+  position: relative;
+}
+
+.sb-list.bullets li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #ffffff;
+}
+
+/* Language list */
+.sb-list.lang li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.lang-name {
+  color: #d8e4f5;
+  font-size: 10px;
+}
+
+.lang-level {
+  color: #ffffff;
+  font-size: 9.5px;
+  font-style: italic;
+}
+
+/* Education blocks in sidebar */
+.edu-block {
+  margin-bottom: 10px;
+}
+
+.edu-block:last-child {
+  margin-bottom: 0;
+}
+
+.edu-degree {
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.edu-school {
+  color: #c0d3ee;
+  font-size: 9.5px;
+  line-height: 1.4;
+}
+
+.edu-date {
+  color: #a0bcdf;
+  font-size: 9px;
+  line-height: 1.4;
+}
+
+/* =============================================
+   MAIN CONTENT
+   ============================================= */
+.main-content {
+  flex: 1;
+  padding: 28px 28px 30px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* ---------- HEADER ---------- */
+.cv-header {
+  margin-bottom: 2px;
+}
+
+.cv-name {
+  font-size: 30px;
+  font-weight: 800;
+  color: #111111;
+  letter-spacing: -0.5px;
+  line-height: 1.1;
+}
+
+.cv-title {
+  font-size: 12px;
+  color: #555555;
+  margin-top: 4px;
+  margin-bottom: 10px;
+  font-weight: 400;
+}
+
+.header-rule {
+  height: 2px;
+  background: #1B3A6B;
+  border-radius: 1px;
+}
+
+/* ---------- SECTION TITLES ---------- */
+.section-title {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #1B3A6B;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding-bottom: 4px;
+  border-bottom: 1.5px solid #1B3A6B;
+  margin-bottom: 10px;
+}
+
+/* ---------- SUMMARY ---------- */
+.summary-text {
+  font-size: 10px;
+  line-height: 1.7;
+  color: #333333;
+}
+
+.summary-text strong {
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+/* ---------- JOB BLOCKS ---------- */
+.job {
+  margin-bottom: 14px;
+}
+
+.job:last-child {
+  margin-bottom: 0;
+}
+
+.job-header {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px;
+  line-height: 1.3;
+}
+
+.job-company {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #111111;
+}
+
+.job-company::after {
+  content: ' |';
+  color: #888;
+  font-weight: 400;
+}
+
+.job-role {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: #1B3A6B;
+}
+
+.job-date {
+  font-size: 9px;
+  color: #777777;
+  margin-top: 2px;
+  margin-bottom: 5px;
+}
+
+.job-bullets {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.job-bullets li {
+  font-size: 10px;
+  color: #333333;
+  line-height: 1.55;
+  padding-left: 14px;
+  position: relative;
+}
+
+.job-bullets li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 6px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #1B3A6B;
+}
+
+/* ---------- PROJECT BLOCKS ---------- */
+.project {
+  margin-bottom: 12px;
+}
+
+.project:last-child {
+  margin-bottom: 0;
+}
+
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 5px;
+}
+
+.project-name {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #111111;
+}
+
+.project-tech {
+  font-size: 9px;
+  color: #777777;
+  white-space: nowrap;
+}
+
+/* ---------- PRINT STYLES ---------- */
+@media print {
+  body {
+    background: none;
+    padding: 0;
+  }
+
+  .cv-wrapper {
+    box-shadow: none;
+    width: 100%;
+    min-height: unset;
+  }
+}
